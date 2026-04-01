@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "KeyForge (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "KeyForge (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
